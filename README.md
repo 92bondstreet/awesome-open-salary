@@ -20,6 +20,7 @@
 * [Populate - Open salaries](https://medium.com/populate-blog/open-salaries-at-populate-be15df504535)
 * [SumAll - Making a Case for Transparent Salaries](https://blog.sumall.com/journal/making-a-case-for-transparent-salaries.html)
 * [Transloadit - Pay](https://transloadit.com/jobs/#pay)
+* [Tivrin - Global Stated-Salary Benchmarks Dataset (2026, CC-BY-4.0)](https://github.com/Tivrin/global-salary-benchmarks-2026) & [Offer Compare Calculator](https://tivrin.com/tools/offer-compare)
 
 ## Formulas
 
